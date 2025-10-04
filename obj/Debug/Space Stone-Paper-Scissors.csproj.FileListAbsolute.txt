@@ -1,0 +1,11 @@
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\bin\Debug\Space Stone-Paper-Scissors.exe.config
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\bin\Debug\Space Stone-Paper-Scissors.exe
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\bin\Debug\Space Stone-Paper-Scissors.pdb
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.csproj.AssemblyReference.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space_Stone_Paper_Scissors.frmSpaceStonePaperScissors.resources
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space_Stone_Paper_Scissors.Properties.Resources.resources
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.csproj.GenerateResource.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.csproj.CoreCompileInputs.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.exe
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.pdb
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\Space Stone-Paper-Scissors\obj\Debug\Space Stone-Paper-Scissors.exe.config

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "af1cfe1c-c23c-40d0-8d81-09ec5877084d": {
+      "ProjectGuid": "af1cfe1c-c23c-40d0-8d81-09ec5877084d",
+      "DisplayName": "Space Stone-Paper-Scissors",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
